@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On The Rocks – Restaurant & Bar | Rudrapur</title>
+<meta name="description" content="Restaurant and bar on Kichha Bypass Road, Rudrapur. North Indian food, cocktails, premium spirits and table booking on WhatsApp.">
+<link rel="icon" type="image/png" href="./logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+html{scroll-behavior:smooth}
+body{background:#FAF3E8;color:#5A3E31;font-family:Poppins,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;color:#2C1A12;font-weight:800;line-height:1.2}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);text-align:center;margin-bottom:2rem}
+section{scroll-margin-top:72px;padding:4rem 1.25rem}
+.alt{background:#F2E4D0}
+.wrap{max-width:68rem;margin:auto}
+.card{background:#E6D2B5;border:1px solid #C8A27A;border-radius:14px;padding:1.4rem}
+.btn{display:inline-block;background:#8C5A2B;color:#FAF3E8;border:1px solid #8C5A2B;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;cursor:pointer}
+.btn:hover{background:#6f451f}
+.ghost{background:#FAF3E8;color:#8C5A2B}
+.ghost:hover{background:#E6D2B5}
+.hoop{height:10px;border-block:3px solid #B87333;background:#8C5A2B}
+.sheet{background:#FAF3E8;border:4px double #B87333;border-radius:6px;padding:1.25rem}
+.row{display:flex;align-items:baseline;gap:.5rem;font-size:.88rem;padding:.32rem 0}
+.row i{flex:1;min-width:.75rem;border-bottom:2px dotted #C8A27A}
+.row b{font-weight:600;color:#2C1A12;white-space:nowrap}
+.row b.p{width:3.4rem;text-align:right}
+.tab{white-space:nowrap;border:1px solid #C8A27A;border-radius:999px;padding:.5rem 1.1rem;font-size:.85rem;font-weight:500}
+.tab[aria-selected=true]{background:#8C5A2B;color:#FAF3E8}
+input,select{width:100%;background:#FAF3E8;border:1px solid #C8A27A;border-radius:8px;padding:.65rem;color:#2C1A12;margin-top:.25rem}
+label{font-size:.85rem;font-weight:500}
+:focus-visible{outline:3px solid #B87333;outline-offset:2px}
+.shot{aspect-ratio:4/3;overflow:hidden;border-radius:14px;background:#E6D2B5;border:1px solid #C8A27A}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.shot:hover img{transform:scale(1.07)}
+dialog{background:#F2E4D0;border:3px solid #B87333;border-radius:12px;padding:.6rem;max-width:min(92vw,900px)}
+dialog::backdrop{background:rgba(90,62,49,.85)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="sticky top-0 z-40 bg-[#FAF3E8] shadow-md">
+ <nav class="wrap flex items-center justify-between gap-3 px-4 py-3">
+  <a href="#home" class="flex items-center gap-2 font-bold text-[#2C1A12]" style="font-family:Cinzel,serif">
+   <img src="./logo.png" alt="" class="h-10 w-10 object-contain" onerror="this.remove()">On The Rocks</a>
+  <div id="links" class="hidden lg:flex absolute lg:static top-full inset-x-0 flex-col lg:flex-row gap-5 bg-[#FAF3E8] p-5 lg:p-0 shadow-md lg:shadow-none text-sm font-medium">
+   <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Bar Menu</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+  </div>
+  <div class="flex items-center gap-2">
+   <a href="#book" class="btn !px-4 !py-2 text-sm">Book a Table</a>
+   <button id="burger" class="lg:hidden text-2xl px-1" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+ </nav>
+ <div class="hoop"></div>
+</header>
+
+<section id="home" class="relative text-center !py-28 bg-cover bg-center" style="background-image:linear-gradient(rgba(242,228,208,.82),rgba(230,210,181,.92)),url('./photo1.png')">
+ <div class="wrap">
+  <h1 class="text-4xl md:text-6xl">On The Rocks<br>Restaurant & Bar</h1>
+  <p class="mt-5 text-lg md:text-xl italic">Better On The Rocks than anywhere</p>
+  <p class="mt-4 inline-block card !py-2 !rounded-full text-sm font-semibold">4.7 ★ on Google (40+ reviews)</p>
+  <div class="mt-7 flex flex-wrap justify-center gap-3"><a href="#book" class="btn">Reserve a Table</a><a href="#menu" class="btn ghost">Explore Bar Menu</a></div>
+ </div>
+</section>
+
+<section id="about"><div class="wrap" data-aos="fade-up">
+ <h2>Good food, well poured</h2>
+ <p class="max-w-2xl mx-auto text-center">A relaxed, trendy bar-and-grill where North Indian favourites share the table with single malts and handcrafted cocktails. Come with friends or bring the family: there’s a Kids’ Menu, and we recommend reserving ahead.</p>
+ <div class="grid sm:grid-cols-3 gap-4 mt-9 text-center">
+  <div class="card"><h3>Timings</h3><p>Open daily<br>Closes 11:00 PM</p></div>
+  <div class="card"><h3>Average cost</h3><p>₹800–1,000<br>per person</p></div>
+  <div class="card"><h3>Families</h3><p>Family-friendly<br>Kids’ Menu available</p></div>
+ </div>
+</div></section>
+
+<section id="menu" class="alt"><div class="wrap">
+ <h2>The Bar Menu</h2>
+ <div id="tabs" role="tablist" class="flex gap-2 overflow-x-auto pb-3 mb-5"></div>
+ <div id="panel" role="tabpanel"></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+ <h2>The Ambience</h2>
+ <div id="grid" class="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+</div></section>
+<dialog id="box"><img id="big" alt="Enlarged view" class="max-h-[78vh] mx-auto"><form method="dialog" class="text-center mt-2"><button class="btn">Close</button></form></dialog>
+
+<section id="book" class="alt"><div class="wrap !max-w-xl">
+ <h2>Reserve a Table</h2>
+ <form id="res" class="card grid sm:grid-cols-2 gap-4">
+  <label class="sm:col-span-2">Name<input name="n" required autocomplete="name"></label>
+  <label>Date<input type="date" name="d" required></label>
+  <label>Time<input type="time" name="t" max="23:00" required></label>
+  <label>Guests<input type="number" name="g" min="1" max="50" value="2" required></label>
+  <label>Seating preference<select name="s"><option>No preference</option><option>Family seating</option><option>Near the bar</option><option>Quiet corner</option></select></label>
+  <button class="btn sm:col-span-2">Send request on WhatsApp</button>
+  <p class="sm:col-span-2 text-xs text-center">Your table is confirmed once we reply.</p>
+ </form>
+</div></section>
+
+<section id="reviews"><div class="wrap text-center">
+ <h2>Rated 4.7 ★ by our guests</h2>
+ <p>40+ Google reviews. Family-friendly, with North Indian food and an extensive bar and cocktail menu.</p>
+ <a class="btn ghost mt-6" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=On+The+Rocks+Restaurant+Bar+Kichha+Bypass+Road+Rudrapur">Read reviews on Google</a>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap grid md:grid-cols-2 gap-6">
+ <div class="card">
+  <h3 class="text-2xl">Find us</h3>
+  <p class="my-3">Ward No 4, Plot-23, Kichha Bypass Rd, Near Mahindra Showroom, Bigbara, Rudrapur, Uttarakhand</p>
+  <p class="mb-4">Open daily, closes 11:00 PM</p>
+  <div class="flex flex-wrap gap-2"><a class="btn" href="tel:+919927160100">Call +91 99271 60100</a><a class="btn ghost" href="https://wa.me/919927160100" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://instagram.com/ontherocks_1" target="_blank" rel="noopener">@ontherocks_1</a></div>
+ </div>
+ <iframe title="Map to On The Rocks" class="w-full min-h-[320px] rounded-2xl border border-[#C8A27A]" loading="lazy" src="https://www.google.com/maps?q=Kichha+Bypass+Road,+near+Mahindra+Showroom,+Bigbara,+Rudrapur,+Uttarakhand&output=embed"></iframe>
+</div></section>
+
+<div class="hoop"></div>
+<footer class="text-center px-5 pt-8 pb-24 text-sm">
+ <img src="./logo.png" alt="On The Rocks logo" class="h-16 mx-auto mb-2" onerror="this.remove()">
+ <p class="font-semibold text-[#2C1A12]">On The Rocks – Restaurant & Bar</p>
+ <p>Drink responsibly. Alcohol is served only to guests of legal drinking age. Never drink and drive.</p>
+</footer>
+
+<div class="fixed right-4 bottom-4 z-30 flex flex-col gap-2 lg:hidden">
+ <a class="btn shadow-lg" href="https://wa.me/919927160100" target="_blank" rel="noopener">WhatsApp</a>
+ <a class="btn ghost shadow-lg text-center" href="tel:+919927160100">Call</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+// Spirits: "Name|30ml|Bottle"
+const spirits=(t,s)=>`<div class="sheet"><h3 class="text-lg mb-1">${t}</h3><div class="row"><i class="!border-0"></i><b class="p">30ml</b><b class="p">Bottle</b></div>${s.split(';').map(x=>{const[n,a,b]=x.split('|');return`<div class="row"><span>${n}</span><i></i><b class="p">₹${a}</b><b class="p">₹${b}</b></div>`}).join('')}</div>`;
+// Priced list: "Name|price|description"
+const list=(t,s)=>`<div class="sheet"><h3 class="text-lg mb-2">${t}</h3>${s.split(';').map(x=>{const[n,p,d]=x.split('|');return`<div class="row"><span class="font-medium">${n}</span><i></i><b>₹${p}</b></div>${d?`<p class="text-xs mb-2">${d}</p>`:''}`}).join('')}</div>`;
+const food=(t,d)=>`<div class="sheet"><h3 class="text-lg">${t}</h3><p class="text-sm mt-1">${d}</p></div>`;
+
+const menu={
+'Malt & Whiskey':[
+ spirits('Single Malt','Glenlivet 12 y.o|249|7200;Glenfiddich 12 y.o|269|8040;Indri|249|6740;Rampur|249|6740;Royale Salute|1053|26330'),
+ spirits('Premium Whiskey','JW Black Label|249|5980;JW Red Label|229|4120;J.W Blonde|229|4460;Chivas Regal 12y|249|5980;Jack Daniel’s No. 7|249|7040;Jack Daniel’s Fire|249|7000;Ballantine’s Finest|199|3200;Dewar’s White Label|199|3320')],
+'Scotch & Rum':[
+ spirits('Blended Scotch','Black Dog 8y|199|3280;Black Dog 12y|229|4480;100 Pipers 8y|199|3220;100 Pipers 12y|199|3550;Teacher’s 50|199|3760;Teacher’s Highland|199|3040;Black & White|199|3220;Vat 69|199|3140'),
+ spirits('Whiskey & Indian Deluxe','Blenders Pride Black|99|2080;Blenders Pride Blue|99|2300;Whistler|99|2040;Antiquity|99|2100;Signature|99|2000;Rockford|99|2100;Royal Ranthambore|129|3260;Royal Stag Barrel|99|1840;Royal Challenge|99|1620;8 PM Black|99|1680'),
+ spirits('Rum, Irish & Liqueur','Jameson|229|4800;Jagermeister|399|6920;Cointreau|199|7540;Triple Sec|129|4960;Old Monk|99|1400;Old Monk Coffee|99|1766;Captain Morgan|99|1540;Bacardi Limón|99|1650;Bacardi Black|99|1460;Bacardi Carta Blanca|99|1900;Camikara Rum|139|3860')],
+'Vodka, Gin & Beer':[
+ spirits('Vodka','Grey Goose|249|6220;Absolut|129|3740;Smirnoff Minty Jamun|99|1960;Magic Moments|99|1520;Magic Moments Apple|99|1620'),
+ spirits('Gin & Tequila','Tanqueray|149|3540;Bombay|149|4060;Jaisalmer|199|6380;Beefeater|149|3980;Jose Cuervo|149|5260;Camino Gold/Silver|149|4920;La Chica|149|4640'),
+ list('Beer (Bottle / Can)','Carlsberg Elephant bottle|339;Carlsberg Elephant can|249;Tuborg Strong bottle|339;Kingfisher Ultra Max 330ml|199;Kingfisher Strong can|249;Kingfisher Ultra 330ml|249;Kingfisher Premium 330ml|199;Bro Code|249;Bacardi Breezer|199')],
+'Cocktails':[
+ list('Signature & Classic','Long Island Ice Tea|445|Rum, gin, vodka, tequila, triple sec, sweet n sour;Margarita|375|Tequila, triple sec, sweet n sour;Cosmopolitan|345|Vodka, triple sec, cranberry, lime;Mojito|345|White rum, mint, lime, sugar, soda;Whisky Sour|345|Whisky, lemon, sugar'),
+ list('More Favourites','Pina Colada|345|Rum, coconut, pineapple;Raspberry Fizz|345|Raspberry, citrus and fizz;Sex on the Beach|345|Vodka, peach, orange, cranberry;The Pegu|345|Gin, orange liqueur, lime, bitters;Pink Lady|345|Gin, grenadine, a creamy finish;Grape Rocket|345|A bold grape special')],
+'Mocktails':[
+ list('Mocktails & Refreshers','Virgin Mojito|195;Blue Eyes|195;Guava Sunrise|195;Shirley Temple|195;Ale Surprise|195'),
+ list('Virgin Mojito Mania','Any flavour|185|Classic, Strawberry, Watermelon, Masala, Mango, Pineapple Coconut')],
+'Food & Kids':[
+ food('Starters','North Indian starters to share over the first round.'),
+ food('Tandoori Platters','Smoky, chargrilled favourites straight from the tandoor.'),
+ food('Curries','Rich North Indian gravies, vegetarian and non-vegetarian.'),
+ food('Breads','Fresh Indian breads to go with your curry.'),
+ food('Kids’ Menu','A dedicated menu for our younger guests. Ask your server for today’s choices.')]
+};
+
+const tabs=$('tabs'),panel=$('panel');
+function show(k){
+ panel.innerHTML=`<div class="grid md:grid-cols-2 gap-5 items-start">${menu[k].join('')}</div>`;
+ [...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.textContent===k));
+}
+for(const k in menu){const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=k;b.onclick=()=>show(k);tabs.append(b)}
+show(Object.keys(menu)[0]);
+
+for(let i=1;i<=6;i++){
+ const b=document.createElement('button');b.className='shot';b.setAttribute('aria-label','Enlarge photo '+i);
+ b.innerHTML=`<img src="./photo${i}.png" alt="On The Rocks photo ${i}" loading="lazy">`;
+ b.onclick=()=>{$('big').src=`./photo${i}.png`;$('box').showModal()};
+ $('grid').append(b);
+}
+$('box').onclick=e=>{if(e.target===$('box'))$('box').close()};
+
+const nav=$('links'),burger=$('burger');
+const toggle=open=>{nav.classList.toggle('hidden',!open);nav.classList.toggle('flex',open);burger.setAttribute('aria-expanded',open)};
+burger.onclick=()=>toggle(nav.classList.contains('hidden'));
+nav.onclick=e=>{if(e.target.tagName==='A')toggle(false)};
+
+const f=$('res'),now=new Date();
+f.d.min=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+f.onsubmit=e=>{
+ e.preventDefault();
+ const msg=`Hello On The Rocks, I’d like to reserve a table.\nName: ${f.n.value}\nDate: ${f.d.value.split('-').reverse().join('-')}\nTime: ${f.t.value}\nGuests: ${f.g.value}\nSeating: ${f.s.value}`;
+ window.open('https://wa.me/919927160100?text='+encodeURIComponent(msg),'_blank');
+};
+
+if(window.AOS)AOS.init({once:true,duration:600,disable:()=>matchMedia('(prefers-reduced-motion: reduce)').matches});
+else document.querySelectorAll('[data-aos]').forEach(e=>e.removeAttribute('data-aos'));
+</script>
+</body>
+</html>
